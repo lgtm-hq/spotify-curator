@@ -46,6 +46,7 @@ jobs:
         ossf.github.io:443
         www.bestpractices.dev:443
     permissions:
+      actions: read
       # read: checkout repository for OpenSSF Scorecard analysis
       contents: read
       # write: upload scorecard results to the Security tab

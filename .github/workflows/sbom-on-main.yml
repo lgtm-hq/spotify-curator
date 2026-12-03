@@ -26,6 +26,7 @@ jobs:
       egress-policy: block
       egress-preset: sbom
     permissions:
+      actions: read
       # write: attach SBOM to release assets (required by reusable-sbom job
       # permissions; also covers repository checkout)
       contents: write
