@@ -23,8 +23,9 @@ jobs:
       egress-preset: github-tooling
       # replace (not append): the reusable's first harden-runner step applies
       # allowed-endpoints verbatim before presets resolve, so a partial append
-      # list blocks github.com at checkout. Full scorecard preset expansion
-      # plus project extras, mirroring podex's caller.
+      # list blocks github.com at checkout. The preset is github-tooling (the
+      # reusable no longer accepts scorecard); this explicit list is what is
+      # enforced: GitHub hosts plus project extras, mirroring podex's caller.
       allowed-endpoints-mode: replace
       allowed-endpoints: >
         github.com:443
