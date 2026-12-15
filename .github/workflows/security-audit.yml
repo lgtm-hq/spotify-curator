@@ -21,13 +21,13 @@ concurrency:
 jobs:
   security-audit:
     # yamllint disable-line rule:line-length
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-security-audit.yml@3323bedd7965d9e7bf5f3867d6a5ceca45534129 # v0.120.0
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-security-audit.yml@5d9a24564b57557c47b030562d49eb300c2c9894 # v0.124.0
     with:
-      tooling-ref: '3323bedd7965d9e7bf5f3867d6a5ceca45534129' # v0.120.0
+      tooling-ref: '5d9a24564b57557c47b030562d49eb300c2c9894' # v0.124.0
       # Org ruleset (checks-spotify-curator): security-audit / 🔐 Security Audit
       job-name: '🔐 Security Audit'
       # yamllint disable-line rule:line-length
-      lintro-image: ghcr.io/lgtm-hq/py-lintro@sha256:02ca559308ac64c1c57dda9ab19e0256650440b37e208730f5175db516861e80
+      lintro-image: ghcr.io/lgtm-hq/py-lintro@sha256:1d27b330367ba6c8e4405726a0b852383fddcefad90b56b77ca57a760ec373f6
       upload-comment-artifact: ${{ github.event_name == 'pull_request' }}
       egress-policy: block
       egress-preset: quality
@@ -44,9 +44,9 @@ jobs:
       github.event_name == 'pull_request' &&
       github.event.pull_request.head.repo.full_name == github.repository
     # yamllint disable-line rule:line-length
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-publish-security-audit-comment.yml@3323bedd7965d9e7bf5f3867d6a5ceca45534129 # v0.120.0
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-publish-security-audit-comment.yml@5d9a24564b57557c47b030562d49eb300c2c9894 # v0.124.0
     with:
-      tooling-ref: '3323bedd7965d9e7bf5f3867d6a5ceca45534129' # v0.120.0
+      tooling-ref: '5d9a24564b57557c47b030562d49eb300c2c9894' # v0.124.0
       egress-policy: block
       egress-preset: github-minimal
     permissions:
